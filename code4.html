@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>吳冠中：中西融合的現代抒情詩人</title>
+    <style>
+        /* (此處可加入你偏好的中文字體，如 'Noto Sans TC') */
+        body {
+            font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1, h2, h3 {
+            font-family: 'Noto Serif TC', serif;
+            font-weight: bold;
+        }
+        h1 {
+            font-size: 2.5em;
+            text-align: center;
+            margin-bottom: 0.5em;
+            color: #2c3e50;
+        }
+        h2 {
+            font-size: 2em;
+            border-left: 5px solid #2c3e50;
+            padding-left: 10px;
+            margin-top: 2em;
+        }
+        h3 {
+            font-size: 1.5em;
+            color: #555;
+            margin-top: 1.5em;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .intro-text {
+            text-align: center;
+            font-size: 1.2em;
+            color: #666;
+            margin-bottom: 2em;
+        }
+
+        /* 導覽列樣式 */
+        .navbar {
+            position: sticky;
+            top: 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 15px 0;
+            z-index: 1000;
+        }
+        .navbar-list {
+            display: flex;
+            justify-content: center;
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+        .navbar-list a {
+            text-decoration: none;
+            color: #555;
+            font-weight: bold;
+            padding: 10px 20px;
+            transition: color 0.3s, background-color 0.3s;
+        }
+        .navbar-list a:hover {
+            color: #2c3e50;
+            background-color: #f0f0f0;
+            border-radius: 5px;
+        }
+        
+        /* 區塊樣式 */
+        .section {
+            background-color: #fff;
+            padding: 40px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        /* 時間軸樣式 */
+        .timeline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .timeline-card {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            flex: 1 1 200px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .timeline-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .timeline-card img {
+            max-height: 120px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        .timeline-card h3 {
+            margin-top: 10px;
+            margin-bottom: 5px;
+        }
+
+        /* 特色卡片樣式 */
+        .features-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            text-align: center;
+        }
+        .feature-card {
+            flex: 1 1 180px;
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .feature-card:hover {
+            transform: scale(1.05);
+            background-color: #eef;
+        }
+        .feature-icon {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .feature-card p {
+            font-size: 0.9em;
+        }
+
+        /* 表格樣式 */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #2c3e50;
+            color: white;
+            font-weight: normal;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        
+        /* 延伸閱讀樣式 */
+        .links-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        .links-list a {
+            color: #2980b9;
+            text-decoration: none;
+            display: block;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .links-list a:hover {
+            text-decoration: underline;
+        }
+
+        /* 響應式設計 */
+        @media (max-width: 768px) {
+            h1 { font-size: 2em; }
+            h2 { font-size: 1.5em; }
+            .navbar-list { flex-wrap: wrap; }
+            .timeline, .features-grid { flex-direction: column; }
+            .timeline-card, .feature-card { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="navbar-list">
+            <li><a href="#intro">首頁</a></li>
+            <li><a href="#timeline">創作歷程</a></li>
+            <li><a href="#features">畫風特色</a></li>
+            <li><a href="#comparison">大師對比</a></li>
+            <li><a href="#readmore">延伸閱讀</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <header id="intro">
+            <h1>吳冠中：從寫實到抽象的抒情詩人</h1>
+            <p class="intro-text">
+                一位將中國水墨意境與西方油畫色彩完美融合的現代藝術大師。
+            </p>
+            <img src="https://via.placeholder.com/1000x500.png?text=吳冠中經典畫作：《江南水鄉》" alt="吳冠中經典畫作：江南水鄉">
+        </header>
+
+        <div class="section" id="timeline">
+            <h2>藝術生涯的四個重要階段</h2>
+            <div class="timeline">
+                <div class="timeline-card">
+                    <h3>留法求學與初期探索期<br>(1947–1950)</h3>
+                    <img src="https://via.placeholder.com/200x120.png?text=早期油畫風景" alt="吳冠中早期油畫">
+                    <p>在巴黎高等美術學院深造，深受西方現代藝術薰陶，奠定西畫基礎。</p>
+                </div>
+                <div class="timeline-card">
+                    <h3>返國適應與寫實主義期<br>(1950–1970)</h3>
+                    <img src="https://via.placeholder.com/200x120.png?text=社會主義題材作品" alt="社會主義題材作品">
+                    <p>受環境影響，風格轉向寫實風景，但畫面中已融入東方山水構圖。</p>
+                </div>
+                <div class="timeline-card">
+                    <h3>中西融合探索期<br>(1970–1980)</h3>
+                    <img src="https://via.placeholder.com/200x120.png?text=《魯迅故鄉》" alt="吳冠中經典作品《魯迅故鄉》">
+                    <p>進入創作的轉捩點，開始探索「油畫民族化」，將西畫技法與水墨意境結合，畫風半抽象化。</p>
+                </div>
+                <div class="timeline-card">
+                    <h3>成熟與抽象意象期<br>(1980–2010)</h3>
+                    <img src="https://via.placeholder.com/200x120.png?text=《黃山松雲》" alt="吳冠中晚期作品《黃山松雲》">
+                    <p>將油畫、水墨、書法融為一體，創作出獨特的「抽象抒情」風格。</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" id="features">
+            <h2>獨特的畫風美學</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🖌️</div>
+                    <h3>中西融合</h3>
+                    <p>將油畫的厚重色彩與中國水墨的飄逸留白巧妙結合。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📜</div>
+                    <h3>抒情意境</h3>
+                    <p>畫作充滿詩意與情感，取材多為江南水鄉、長江山川。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✒️</div>
+                    <h3>線條韻律</h3>
+                    <p>線條如同書法，富有節奏感與流動性，成為畫面的骨架。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏔️</div>
+                    <h3>形與意兼顧</h3>
+                    <p>在抽象化的同時，仍保留可辨識的具象景物意象。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">☁️</div>
+                    <h3>留白</h3>
+                    <p>源於中國畫的虛實關係，透過留白處理畫面空間，引人遐想。</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>不僅是畫家，更是思想家</h2>
+            <ul>
+                <li>
+                    <h3>獨創的中西融合路徑</h3>
+                    <p>被譽為「把油畫民族化，把國畫現代化」的先行者，為中國現代藝術提供了新的方向。</p>
+                </li>
+                <li>
+                    <h3>詩意江南系列</h3>
+                    <p>以《江南水鄉》為代表，將中國江南的柔美轉化為國際化的視覺語言，成為其藝術符號。</p>
+                </li>
+                <li>
+                    <h3>深遠的理論影響</h3>
+                    <p>其提出的「風箏不斷線」等藝術理論，影響了整個中國現代美術界。</p>
+                </li>
+            </ul>
+        </div>
+
+        <div class="section" id="comparison">
+            <h2>吳冠中 vs 趙無極：兩位大師的藝術之路</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>比較項目</th>
+                        <th>吳冠中 (Wu Guanzhong)</th>
+                        <th>趙無極 (Zao Wou-Ki)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>表現形式</td>
+                        <td><b>抽象抒情</b>，保留具象意象。</td>
+                        <td><b>完全抽象</b>，畫面無可辨識的具象物體。</td>
+                    </tr>
+                    <tr>
+                        <td>畫面核心</td>
+                        <td>以<b>線條</b>為骨架，注重<b>結構與空間</b>。</td>
+                        <td>以<b>色彩</b>為核心，追求色彩的流動與爆發。</td>
+                    </tr>
+                    <tr>
+                        <td>創作意圖</td>
+                        <td>透過藝術表達對<b>故土山川的詩意情感</b>。</td>
+                        <td>藉由抽象形式表現<b>內心的情緒與宇宙洪荒</b>。</td>
+                    </tr>
+                    <tr>
+                        <td>留白運用</td>
+                        <td>留白是<b>具象景物的虛化</b>，構成山水意境。</td>
+                        <td>留白是<b>純粹的空間與光線</b>，增強畫面的戲劇性。</td>
+  
